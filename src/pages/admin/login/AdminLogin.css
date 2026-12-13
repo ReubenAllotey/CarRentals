@@ -1,0 +1,7 @@
+.admin-login { display: grid; align-items: start; justify-items: center; min-height: 100vh; padding: clamp(2rem, 9vh, 7rem) var(--gutter); background: #f5f6f8; color: var(--navy-raised); }
+.admin-login__panel { display: grid; gap: 0.875rem; width: min(100%, 28rem); }
+.admin-login__panel > p:first-child { font-weight: 700; }
+.admin-login__panel .page-title { font-size: clamp(1.75rem, 4vw, 2.375rem); }
+.admin-login__panel > a { justify-self: start; }
+.admin-login__form { display: grid; gap: 0.875rem; }
+.admin-login__form label { display: grid; gap: 0.35rem; font-weight: 650; }

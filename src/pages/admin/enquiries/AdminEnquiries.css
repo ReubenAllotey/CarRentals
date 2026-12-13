@@ -1,0 +1,7 @@
+.admin-enquiries-row { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr) minmax(0, 0.85fr) minmax(0, 0.75fr); }
+.admin-enquiries-row small { display: block; color: var(--muted); }
+.admin-enquiry-message { padding: 0.875rem 1rem; border-radius: 0.5rem; background: var(--ivory); white-space: pre-wrap; }
+
+@media (max-width: 64rem) {
+  .admin-enquiries-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

@@ -1,0 +1,112 @@
+.catalogue {
+  color: var(--navy-raised);
+}
+
+.catalogue > .page-title {
+  width: fit-content;
+}
+
+.catalogue__lead, .catalogue__status {
+  margin-top: 0.75rem;
+  color: var(--muted);
+}
+
+.catalogue__controls {
+  display: grid;
+  gap: 0.625rem;
+  margin-top: 2rem;
+}
+
+.catalogue__controls label {
+  font-weight: 700;
+}
+
+.catalogue__search, .catalogue__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.catalogue__rental-mode {
+  display: grid;
+  gap: 0.375rem;
+  justify-items: start;
+  margin-bottom: 0.5rem;
+}
+
+.catalogue__search input, .catalogue__rental-mode select {
+  width: min(100%, 25rem);
+  min-height: 2.875rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #c8cdd3;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: inherit;
+}
+
+.catalogue__rental-mode select {
+  width: min(100%, 12rem);
+  font-weight: 500;
+}
+
+.catalogue__filters {
+  margin-block: 0.5rem;
+}
+
+.catalogue__filters button {
+  min-height: 2.5rem;
+  padding: 0.375rem 0.875rem;
+  border: 1px solid #c8cdd3;
+  border-radius: 2rem;
+  background: #fff;
+  color: inherit;
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+
+.catalogue__filters button[aria-pressed='true'] {
+  border-color: var(--navy-raised);
+  background: var(--navy-raised);
+  color: #fff;
+}
+
+.catalogue__empty {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 2rem 1rem;
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.875rem;
+  text-align: center;
+}
+
+.catalogue__empty h2 {
+  font-size: 1.375rem;
+}
+
+.fleet__grid.fleet__grid--catalogue {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.fleet__grid--catalogue .vehicle-card {
+  background: #fff;
+}
+
+.fleet__grid--catalogue .vehicle-card__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+@media (max-width: 62rem) {
+  .fleet__grid.fleet__grid--catalogue {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  .fleet__grid.fleet__grid--catalogue {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

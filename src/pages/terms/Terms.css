@@ -1,0 +1,50 @@
+.terms-page {
+  max-width: 55rem;
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  color: var(--navy-raised);
+}
+
+.terms-page__heading { margin-bottom: clamp(1.5rem, 4vw, 2.75rem); text-align: center; }
+.terms-page__heading .page-title { width: fit-content; margin-inline: auto; }
+
+.terms-page__heading p {
+  display: inline-block;
+  margin-top: 0.875rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 2rem;
+  background: #faebd1;
+  color: #59421a;
+  font-weight: 650;
+}
+
+.terms-page__list {
+  display: grid;
+  gap: 0.875rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.terms-page__card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(0.65rem, 2.5vw, 1rem);
+  padding: clamp(0.875rem, 3vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: 0.875rem;
+  background: #fff;
+}
+
+.terms-page__number {
+  display: grid;
+  width: 2rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  background: #faebd1;
+  font-weight: 750;
+}
+
+.terms-page__card h2 { margin: 0.25rem 0 0.5rem; font-size: clamp(1.12rem, 2.5vw, 1.375rem); }
+.terms-page__card p { color: var(--muted); line-height: 1.65; }

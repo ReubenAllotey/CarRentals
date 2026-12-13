@@ -1,0 +1,7 @@
+project_id = "joshllotey-rentals"
+
+[functions.submit-booking]
+verify_jwt = false
+
+[functions.submit-enquiry]
+verify_jwt = false

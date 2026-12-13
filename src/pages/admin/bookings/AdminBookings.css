@@ -1,0 +1,15 @@
+.admin-bookings-row { grid-template-columns: minmax(7rem, 1.15fr) repeat(3, minmax(0, 1fr)) minmax(0, 0.8fr) minmax(0, 1.1fr); }
+.admin-booking-reference { font-size: 0.875rem; }
+.admin-booking-section { display: grid; gap: 0.625rem; padding-bottom: 1rem; border-bottom: 1px solid var(--admin-border); }
+.admin-booking-section > button { justify-self: start; }
+.admin-documents:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 0.75rem; }
+.admin-document { display: grid; align-content: start; justify-items: start; gap: 0.625rem; padding: 0.75rem; border: 1px solid var(--admin-border); border-radius: 0.625rem; }
+.admin-document img { display: block; width: 100%; max-height: 18rem; object-fit: contain; }
+.admin-payment-form { border-top: 1px solid var(--admin-border); padding-top: 0.875rem; }
+.admin-form .admin-payment-confirmation { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; }
+.admin-booking-reload { justify-self: start; }
+
+@media (max-width: 64rem) {
+  .admin-bookings-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-bookings-row .admin-booking-reference { grid-column: 1 / -1; }
+}

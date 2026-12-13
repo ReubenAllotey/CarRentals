@@ -1,0 +1,66 @@
+.rental-stats {
+  --stats-divider: #ffffff26;
+  margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+  padding: clamp(1rem, 2.6vw, 2rem);
+  border-radius: 1rem;
+  background: var(--navy-raised);
+  color: #fff;
+}
+
+.rental-stats__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.rental-stats__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.75rem clamp(0.375rem, 1vw, 1rem);
+  text-align: center;
+}
+
+.rental-stats__item + .rental-stats__item {
+  border-inline-start: 1px solid var(--stats-divider);
+}
+
+.rental-stats__item svg {
+  width: clamp(1.75rem, 3vw, 2.375rem);
+  height: clamp(1.75rem, 3vw, 2.375rem);
+  color: var(--amber);
+}
+
+.rental-stats__promise {
+  margin-block: auto;
+  font-size: clamp(1rem, 1.65vw, 1.25rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.rental-stats__value {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: clamp(1.5rem, 3.45vw, 2.75rem);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+@media (max-width: 46rem) {
+  .rental-stats__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rental-stats__item:nth-child(odd) {
+    border-inline-start: 0;
+  }
+
+  .rental-stats__item:nth-child(n + 3) {
+    border-block-start: 1px solid var(--stats-divider);
+  }
+}
